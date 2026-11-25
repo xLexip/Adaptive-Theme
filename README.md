@@ -5,7 +5,7 @@
 [![Latest Version](https://img.shields.io/github/v/release/xLexip/Adaptive-Theme?style=flat&logo=github&label=Release)](https://github.com/xLexip/Adaptive-Theme/releases)
 [![Stars](https://img.shields.io/github/stars/xLexip/Adaptive-Theme?style=flat&logo=github&label=Stars)]()
 <a href="https://play.google.com/store/apps/details?id=dev.lexip.hecate">
-<img src="https://img.shields.io/badge/Downloads-20,000+-brightgreen?logo=google-play&logoColor=white" alt="Play Store Download Count 20,000+">
+<img src="https://img.shields.io/badge/Downloads-25,000+-brightgreen?logo=google-play&logoColor=white" alt="Play Store Download Count 25,000+">
 </a>
 <br>
 <a href="https://www.youtube.com/watch?v=8zCZFw_wx-Y">
@@ -129,9 +129,6 @@ Issues, questions, and feature ideas are welcome – please [open an issue](http
 * **Architecture:** Follows the MVVM pattern with a Single-Activity architecture.
 * **Reactive Data:** ViewModels expose data via Kotlin Flows and manage concurrency with Coroutines.
 * **Persistence:** Type-safe settings storage utilizing Jetpack DataStore.
-* **Release announcements:** Existing users see a dismissible “What’s new” dialog once
-  per major/minor release. Fresh installs establish a baseline; patch updates retain
-  any unread announcement without creating another one. See [release announcement maintenance](docs/whats-new.md).
 * **Background Work:** Sensor operations run event-driven – only upon screen-on
   broadcasts – ensuring zero unnecessary battery drain in the background.
 * **WebADB Setup Website:** Simple browser-based setup tool for permission granting using WebADB ([source code](https://github.com/xLexip/Adaptive-Theme-Setup)).
