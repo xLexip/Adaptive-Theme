@@ -5,7 +5,7 @@
 [![Latest Version](https://img.shields.io/github/v/release/xLexip/Adaptive-Theme?style=flat&logo=github&label=Release)](https://github.com/xLexip/Adaptive-Theme/releases)
 [![Stars](https://img.shields.io/github/stars/xLexip/Adaptive-Theme?style=flat&logo=github&label=Stars)]()
 <a href="https://play.google.com/store/apps/details?id=dev.lexip.hecate">
-<img src="https://img.shields.io/badge/Downloads-20,000+-brightgreen?logo=google-play&logoColor=white" alt="Play Store Download Count 20,000+">
+<img src="https://img.shields.io/badge/Downloads-25,000+-brightgreen?logo=google-play&logoColor=white" alt="Play Store Download Count 25,000+">
 </a>
 <br>
 <a href="https://www.youtube.com/watch?v=8zCZFw_wx-Y">
@@ -129,9 +129,6 @@ Issues, questions, and feature ideas are welcome – please [open an issue](http
 * **Architecture:** Follows the MVVM pattern with a Single-Activity architecture.
 * **Reactive Data:** ViewModels expose data via Kotlin Flows and manage concurrency with Coroutines.
 * **Persistence:** Type-safe settings storage utilizing Jetpack DataStore.
-* **Release announcements:** Existing users see a dismissible “What’s new” dialog once
-  per major/minor release. Fresh installs establish a baseline; patch updates retain
-  any unread announcement without creating another one. See [release announcement maintenance](docs/whats-new.md).
 * **Background Work:** Sensor operations run event-driven – only upon screen-on
   broadcasts – ensuring zero unnecessary battery drain in the background.
 * **WebADB Setup Website:** Simple browser-based setup tool for permission granting using WebADB ([source code](https://github.com/xLexip/Adaptive-Theme-Setup)).
@@ -157,7 +154,7 @@ Some manufacturers apply additional background restrictions even when battery us
 - **Other devices:** Check the manufacturer-specific guidance at [Don’t Kill My App](https://dontkillmyapp.com).
 
 **How does Wallpaper Theme Sync work?**
-Choose a light and a dark wallpaper in the app. When Adaptive Theme changes the system theme, it replaces the home screen wallpaper with the matching image. **Change Lock Screen** is off by default for new installations, so choosing wallpapers preserves your current lock screen wallpaper. When upgrading, users who already had Wallpaper Theme Sync active keep lock screen changes enabled to preserve their previous behavior. An explicitly saved lock screen choice is always respected. Enable it in the Wallpaper settings to also sync the lock screen. The lock screen options appear only while Wallpaper Theme Sync is on. **Blur Lock Screen** appears below **Change Lock Screen** only while lock screen changes are on; its setting is remembered when hidden. Turning the option on applies the current theme's wallpaper to the lock screen immediately. Turning it off does not restore a wallpaper already replaced. The change can take a moment and may briefly affect performance, especially with large images. The wallpaper is also switched when you or another app toggle the system theme manually.
+Choose a light and a dark wallpaper in the app. When Adaptive Theme changes the system theme, it replaces the home screen wallpaper with the matching image. The change can take a moment and may briefly affect performance, especially with large images. The wallpaper is also switched when you or another app toggle the system theme manually. Changing the lock screen wallpaper is disabled by default for new installations, so choosing wallpapers preserves your current lock screen wallpaper. You can optionally blur the lock screen wallpaper. 
 
 **Does it work on tablets?**
 No. Due to a technical limitation, Adaptive Theme is currently limited to smartphones.
